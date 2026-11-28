@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kuydigital.gridconsole",
+      "sha256_cert_fingerprints": [
+        "81:40:09:5B:5F:FA:0F:62:1D:7D:C6:B3:1E:C9:33:0B:0F:00:8B:88:63:9F:B7:A8:D3:5F:B9:B3:9F:EA:4C:EA"
+      ]
+    }
+  }
+]
